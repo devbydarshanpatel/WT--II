@@ -3,7 +3,7 @@
 
 const path = require('path');
 const p = "//folder//subfolder////file.txt";
-const n = path.normalize(problematicPath);
+const n = path.normalize(p);
 
 console.log('Original path:', p);
 console.log('Normalised path:', n);
