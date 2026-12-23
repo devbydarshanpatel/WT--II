@@ -1,0 +1,38 @@
+10. Write a detailed note on package.json
+
+package.json is an important configuration file in a Node.js project.
+package.json stores information about the project, such as its name, version, description, dependencies, and scripts.
+
+It is used by NPM (Node Package Manager) to manage packages and project dependencies.
+------------------------------------------------------------------------------------------------------------------------------
+Commands:
+
+cmd
+npm i
+npm init -y
+npm install cors
+npm install -g nodemon
+npm install express@4.21.1
+npm i express@latest
+npm uninstall cors express
+npm i cors express
+npm list
+------------------------------------------------------------------------------------------------------------------------------
+Example : 
+{
+  "name": "npm-lab-1",
+  "version": "1.0.0",
+  "description": "My first Node.js project",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"No test specified\""
+  },
+  "author": "Student",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.1",
+    "cors": "^2.8.5"
+  }
+}
+------------------------------------------------------------------------------------------------------------------------------
