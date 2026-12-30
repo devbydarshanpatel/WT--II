@@ -1,0 +1,9 @@
+npm i
+npm init -y
+npm install cors
+npm install -g nodemon
+npm install express@4.21.1
+npm i express@latest
+npm uninstall cors express
+npm i cors express
+npm list
